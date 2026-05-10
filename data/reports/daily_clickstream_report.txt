@@ -1,0 +1,27 @@
+Daily E-Commerce Clickstream Report
+===================================
+
+Top 5 Most Viewed Products
+--------------------------
+product_id
+P102    2050
+P103    2039
+P101    2031
+P104    2023
+P105    1989
+Name: count, dtype: int64
+
+User Segmentation
+-----------------
+Total Buyers: 51
+Total Window Shoppers: 0
+
+Conversion Rate by Category
+---------------------------
+            views  purchases  conversion_rate_percent
+category                                             
+Camera       1989        444                    22.32
+Headphones   2039        406                    19.91
+Laptop       2031        447                    22.01
+Mobile       2050        416                    20.29
+Smartwatch   2023        415                    20.51
